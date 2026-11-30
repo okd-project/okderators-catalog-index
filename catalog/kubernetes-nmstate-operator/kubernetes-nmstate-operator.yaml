@@ -11,4 +11,5 @@ package: kubernetes-nmstate-operator
 name: alpha
 entries:
   - name: kubernetes-nmstate-operator.v4.20.0-2025-12-27-212436
-
+  - name: kubernetes-nmstate-operator.v4.20.0-2026-11-30-103744
+    replaces: kubernetes-nmstate-operator.v4.20.0-2025-12-27-212436
